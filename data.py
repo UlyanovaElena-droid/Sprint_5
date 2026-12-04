@@ -9,6 +9,4 @@ def generate_random_credentials():
     password = faker.password(length = 6)
     return full_name, email, password
 
-# фиксированные данные для проверок
-def get_fixed_credentials():
-    return "Elena_Ulyanova_59_555@ya.ru", "123654"
+
